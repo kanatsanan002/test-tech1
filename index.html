@@ -1,0 +1,37 @@
+<!--คำสารภาพไม่ได้ใช่chatgptช่วยเขียนนะคะแต่ใช้github copilot ช่วยเขียนที่อยู่ในvscode-->
+<!--แค่search google แต่อยากมีประสบการณ์การทำงานจริงๆ เป็นเด็กฝึกงานก็ได้ค่ะ ไม่รับเงินเดือนก็ได้ค่ะ ขอแค่มีประสบการณ์การทำงานจริงๆ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <h3>ผู้ใช้กรอกได้ 1 ช่อง</h3>
+    <table border ="1" >
+        <tr>
+                <th>100</th>
+                <th>7</th>
+                <th>107</th>
+                <th>3</th>
+                <th>104</th>
+        </tr>
+        <tr>
+            <td><input type="text" id="num1" oninput="fillFractions(1)"></td>
+            <td><input type="text" id="num2" oninput="fillFractions(2)"></td>
+            <td><input type="text" id="num3" oninput="fillFractions(3)"></td>
+            <td><input type="text" id="num4" oninput="fillFractions(4)"></td>
+            <td><input type="text" id="num5" oninput="fillFractions(5)"></td>
+        </tr>
+    </table>
+    <button onclick="checkAnswer()">go</button>
+    <button onclick="resetFields()">clear</button>
+    <div id="sumResult"></div>
+    
+    
+</body>
+    <script src="script.js"></script>
+
+</html>
